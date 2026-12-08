@@ -1,0 +1,7 @@
+{
+  "message_id": "atlas-plan-recu",
+  "subject": "Re: Plan fournisseur",
+  "body": "Bonjour, voici le plan de montage en pièce jointe.",
+  "sender": "plans@fournisseur.example",
+  "thread_id": "atlas-plan"
+}

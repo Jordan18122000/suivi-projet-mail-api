@@ -1,0 +1,19 @@
+{
+  "id": "atlas-plan",
+  "project_id": "ATLAS",
+  "title": "Recevoir le plan fournisseur",
+  "kind": "relance",
+  "owner": "Léa",
+  "waiting_on": "plans@fournisseur.example",
+  "status": "waiting",
+  "due_at": "2026-12-06T20:42:14.366372Z",
+  "deadline_status": "overdue",
+  "priority": "high",
+  "priority_reason": "Échéance dépassée",
+  "next_step": "confirm_completion",
+  "source_mail_id": "atlas-plan-initial",
+  "closure_candidate_mail_id": "atlas-plan-recu",
+  "closure_mail_id": null,
+  "estimated_minutes": 10,
+  "actual_minutes": null
+}
