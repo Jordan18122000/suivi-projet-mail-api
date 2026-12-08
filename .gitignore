@@ -1,3 +1,13 @@
 .venv/
 __pycache__/
 data/
+.venv/
+__pycache__/
+/data/
+/backend/data/
+.env
+.env.local
+.env.*.local
+node_modules/
+dist/
+*.tsbuildinfo
